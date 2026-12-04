@@ -1,7 +1,7 @@
 pull_request_rules:
   - name: automatic merge on CI success
     conditions:
-      - status-success=test (15.x)
+      - check-success=test (15.x)
     actions:
       merge:
         method: merge
